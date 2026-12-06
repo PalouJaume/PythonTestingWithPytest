@@ -58,7 +58,7 @@ def list_done_cards():
     List 'done' cards in db.
     """
     with cards_db() as db:
-        breakpoint()
+        #breakpoint()
         the_cards = db.list_done_cards()
         print_cards_list(the_cards)
 
