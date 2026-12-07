@@ -1,0 +1,28 @@
+[build-system]
+requires = ["flit_core >=3.11,<5"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "pytest-skip-slow"
+authors = [{name = "Eduardo Palou de Comasema", email = "edu.nopersonal@gmail.com"}]
+readme = "README.md"
+classifiers = [
+    "Framework :: Pytest"
+]
+license = "MIT"
+license-files = ["LICENSE"]
+dynamic = ["version", "description"]
+dependencies = ["pytest>=6.2.0"]
+requires-python = ">3.7"
+
+[project.urls]
+Home = "https://-"
+
+[project.entry-points.pytest11]
+skip_slow = "pytest_skip_slow"
+
+[project.optional-dependencies]
+test = ["tox"]
+
+[tool.flit.module]
+name = "pytest_skip_slow"

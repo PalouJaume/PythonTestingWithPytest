@@ -1,4 +1,11 @@
+"""
+A pytest plugin to skip `@pytest.mark.slow` tests by default.
+Include the slow tests with `--slow`.
+"""
+
 import pytest
+
+__version__ = "0.0.1"
 
 
 def pytest_configure(config):
